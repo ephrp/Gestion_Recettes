@@ -1,9 +1,9 @@
-##INF3135 - Construction et maintenance de logiciels  -TP3 - Hiver 2024
+## INF3135 - Construction et maintenance de logiciels  -TP3 - Hiver 2024
 
 ```sh
 Projet : Recherche 
 ```
-##Description du programme.
+## Description du programme.
 
 Dans le cadre du TP3, nous devons concevoir un logiciel servant à effectuer des recherhes dans une banque de recettes.
 L'utilisateur aura la possibilité de spécifier un fichier au démarrage. Le fichier contiendra la banque de recettes dans laquelle
@@ -25,7 +25,7 @@ Tout autre combinaision est considérée invalide et donc nous aurons le message
 Notons que les résulats des recherches sont triés par ordre alphabétique et les critères de recherches sont insensibles à la casse.
 NB: Nous avons la possibilité  de quitter le programme lorsque nous le voulons : il suffit juste d'entrer la lettre 'q ou Q'.
 
-##Fonctionnement du programme.
+## Fonctionnement du programme.
 
 Le projet est structuré comme suit :
 4 modules (list.c, stats.c, recherche.c et main.c).
@@ -39,7 +39,7 @@ Le dernier module main.c est le point d'entrée du logiciel. C'est à l'intérie
 Notons que chaque fichier est lié respectivement à leur entete : list.c lié à list.h, stats.c à stats.h, recherche.c à recherche.h.
 Les fichiers .h contiennent les déclarations des fonctions qui sont implémentées respectivement dans les fichiers .c.
 
-##Gestion statistiques.
+## Gestion statistiques.
 Voici les statistiques à produire 
 - Le nombre de lignes dans le fichier d'entrée.
 - Le nombre de mots sans doublons.
@@ -50,7 +50,7 @@ Voici les statistiques à produire
 - La catégorie qui a le plus grand nombre de recettes.
 - La recette la plus longue (en termes de nombre de caractères).
 
-##Compilation et éxecution du programme.
+## Compilation et éxecution du programme.
 J'ai créer un fichier Makefile qui permet de compiler le projet. Dans le meme repertoire ou se trouve les fichiers list.h, list.c, stats.h, stats.c, recherche.h, recherche.c et main.c , 
 j'execute la commande 'make', cette commande compile les 4 fichiers .h successivement et crée un éxecutable nommé recherche.
 Il faut s'assurer que tous les fichiers soient dans le meme repertoire.
@@ -69,7 +69,7 @@ Une fois cette commande executée, le logiciel est lancé mais cette fois ci les
 Pour les deux types d'execution , nous aurons la possibilité d'effectuer nos recherches. Le programme va tourner en boucle jusqu'à ce que
 l'utilisateur lui meme décide de quitter le jeu et là il aura un message 'Au revoir'.
 
-##Gestion des tests.
+## Gestion des tests.
 Cunits : Avant de tout commencer , j'ai entré la commande :
 ```sh
 sudo apt install libcunit libcunit1-doc libcunit1-dev
