@@ -12,8 +12,5 @@ test:
   stage: test
   script:
     - gcc cunit.c -o cunit -lcunit
-    - ./cunit
-   artifacts:
-     paths:
-      - cunit.xml 
+    - ./cunit 
 
