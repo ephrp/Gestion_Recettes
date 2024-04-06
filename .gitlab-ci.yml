@@ -1,0 +1,19 @@
+stages:
+  - build
+  - test
+
+build:
+  stage: build
+  script:
+    - make
+    - ./recherche fichierTests/menu.txt -S stats.txt < tests/test1.txt
+
+test:
+  stage: test
+  script:
+    - gcc cunit.c -o cunit -lcunit
+    - ./cunit
+   artifacts:
+     paths:
+      - cunit.xml 
+
