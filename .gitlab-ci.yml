@@ -5,7 +5,7 @@ stages:
 build:
   stage: build
   script:
-    - make
+    - gcc -o recherche list.c stats.c recherche.c main.c -Wall -Wextra 
     - ./recherche fichierTests/menu.txt -S stats.txt < tests/test1.txt
 
 test:
